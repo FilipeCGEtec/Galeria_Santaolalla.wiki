@@ -3,7 +3,7 @@
 Esta wiki apresentará as diferentes partes que compõem a aplicação e apresentará informações sobre o próprio compositor, Gustavo Santaolalla.
 
 ## Sumário
-- Gustavo Santaolalla
+- [Gustavo Santaolalla](https://github.com/FilipeCGEtec/Gustavo_Santaolalla_Mobile/wiki/Gustavo-Santaolalla)
    - [Biografia](https://github.com/FilipeCGEtec/Gustavo_Santaolalla_Mobile/wiki/Gustavo-Santaolalla#biografia)
    - [Músicas](https://github.com/FilipeCGEtec/Gustavo_Santaolalla_Mobile/wiki/Gustavo-Santaolalla#m%C3%BAsicas)
 - Sobre a aplicação
