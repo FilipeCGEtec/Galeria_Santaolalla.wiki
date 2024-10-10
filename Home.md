@@ -9,7 +9,8 @@ Esta wiki apresentará as diferentes partes que compõem a aplicação e apresen
 - [Sobre a aplicação](https://github.com/FilipeCGEtec/Gustavo_Santaolalla_Mobile/wiki/Sobre-a-Aplica%C3%A7%C3%A3o)
    - [Página Inicial](https://github.com/FilipeCGEtec/Gustavo_Santaolalla_Mobile/wiki/Sobre-a-Aplica%C3%A7%C3%A3o#tela-inicial)
    - [Página do Artista](https://github.com/FilipeCGEtec/Gustavo_Santaolalla_Mobile/wiki/Sobre-a-Aplica%C3%A7%C3%A3o#p%C3%A1gina-do-compositor)
-   - Página das Músicas
+   - [Página de Mídia](https://github.com/FilipeCGEtec/Gustavo_Santaolalla_Mobile/wiki/Sobre-a-Aplica%C3%A7%C3%A3o#p%C3%A1gina-de-m%C3%ADdia)
+   - [Página das Músicas]()
 - Desenvolvimento das telas
    - Registro de Desenvolvimento
    - Diagramação
