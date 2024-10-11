@@ -14,3 +14,8 @@
 - **7***: Representa um widget de Texto, usado como forma de apresentar o conteúdo da página;
 - **8***: Representa um Widget de Imagem, usado unicamente para apresentar a figura do compositor;
 - **9***: Representa um widget de carrossel, para mostrar diferentes imagens de mídia.
+
+
+### Widget: Just_Audio
+Este é um Widget importado para fazer uso de um player de música. O widget está atualmente (11/10/2024) em sua versão 0.9.41 e pode ser visto com mais detalhes na postagem oficial.
+- [Link](https://pub.dev/packages/just_audio) para o Widget
