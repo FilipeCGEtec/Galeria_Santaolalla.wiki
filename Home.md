@@ -14,4 +14,4 @@ Esta wiki apresentará as diferentes partes que compõem a aplicação e apresen
 - [Desenvolvimento das telas](https://github.com/FilipeCGEtec/Gustavo_Santaolalla_Mobile/wiki/Desenvolvimento-das-Telas)
    - [Disposição dos Elementos](https://github.com/FilipeCGEtec/Gustavo_Santaolalla_Mobile/wiki/Desenvolvimento-das-Telas#distribui%C3%A7%C3%A3o-dos-elementos)
    - [Explicação dos Elementos](https://github.com/FilipeCGEtec/Gustavo_Santaolalla_Mobile/wiki/Desenvolvimento-das-Telas#explica%C3%A7%C3%A3o-dos-elementos)
-   - Diagramação
+   - Diagramas
