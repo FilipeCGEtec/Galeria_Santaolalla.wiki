@@ -23,3 +23,7 @@ Ao voltar para a Argentina sua carreira disparou de lá, uma vez que suas músic
 
 
 ![Imagem Gustavo Santaolla](https://images.impresa.pt/expresso/2024-09-02-gustavo_santaolalla-by-piper-ferguson_t-_idp.jpg-4bf31c0b/original)
+
+## Fontes
+- https://www.umusicpub.com/latin/Artists/G/Gustavo-Santaolalla.aspx
+- https://americanrepertorytheater.org/bio/gustavo-santaolalla/
